@@ -578,6 +578,7 @@ h1,h2,h3{font-family:var(--font-head);font-weight:600;line-height:1.15;margin:0}
 }
 .dress__sub{margin:-6px 0 0;text-align:center;font-family:var(--font-script);font-size:clamp(1.6rem,3.4vw,2.4rem);color:var(--gold-light)}
 .red-accent--hero{max-width:760px;margin:46px auto 0;padding:56px 36px;background:rgba(40,4,8,.55);backdrop-filter:blur(2px)}
+.red-accent--hero p{font-size:1.05rem;line-height:1.7;max-width:600px;margin:20px auto 0;color:var(--paper)}
 .red-accent--hero h3{font-size:clamp(1.8rem,4vw,2.8rem);margin:0}
 
 /* УТП */
@@ -675,7 +676,6 @@ h1,h2,h3{font-family:var(--font-head);font-weight:600;line-height:1.15;margin:0}
     <ul class="nav__links">
       <li><a href="#about">О вечере</a></li>
       <li><a href="#dresscode">Дресс-код</a></li>
-      <li><a href="#program">Программа</a></li>
       <li><a href="#tickets">Билеты</a></li>
       <li><a href="#booking">Регистрация</a></li>
     </ul>
@@ -747,7 +747,7 @@ h1,h2,h3{font-family:var(--font-head);font-weight:600;line-height:1.15;margin:0}
       <div class="about__text reveal">
         <p>Новогодний вечер задуман как встреча большой итальянской семьи дизайнеров, архитекторов и создателей интерьеров.</p>
         <p>Мы перенесемся в атмосферу уютной итальянской деревни: один просторный зал, музыка, шутки и искренние тосты, как за большим семейным столом. Создавать нужное настроение и вести этот вечер будет наш харизматичный ведущий — <strong class="name-hl">Roman Buch</strong>.</p>
-        <p>Никаких презентаций и делового этикета — только настоящее веселье, отдых и неповторимый итальянский колорит.</p>
+        <p>Никаких презентаций и делового общения — настоящее веселье и отдых в кругу коллег и единомышленников.</p>
       </div>
 
       <!-- Ведущий вечера Roman Buch: фото встроено прямо в файл (base64), отдельный файл не нужен -->
@@ -789,117 +789,13 @@ h1,h2,h3{font-family:var(--font-head);font-weight:600;line-height:1.15;margin:0}
   <div class="wrap">
     <span class="section__eyebrow reveal">II &nbsp;·&nbsp; Дресс-код</span>
     <h2 class="section__title reveal">Style El Dezini</h2>
-    <p class="dress__sub reveal">Стиль итальянской деревни</p>
     <div class="ornament reveal"><span class="dia"></span></div>
 
     <!-- Акцентный красный блок на фоне красной новогодней ленты -->
     <div class="red-accent red-accent--hero reveal">
       <div class="ribbon"></div>
-      <h3>Красный цвет — символ праздника</h3>
-    </div>
-  </div>
-</section>
-
-<!-- =================================================================
-     4. ПРОГРАММА ВЕЧЕРА (сценарий) — подача пяти сетов встроена в таймлайн
-     ================================================================= -->
-<section class="section section--choco" id="program">
-  <div class="wrap">
-    <span class="section__eyebrow reveal">III &nbsp;·&nbsp; Сценарий вечера</span>
-    <h2 class="section__title reveal">Программа вечера</h2>
-    <div class="ornament reveal"><span class="dia"></span></div>
-    <p class="section__lead reveal">Пять гастрономических сетов от собственной сыроварни — часть сценария. Подача сопровождается театрализованными элементами, весь вечер — игристое вино.</p>
-
-    <div class="timeline">
-      <div class="tl-item reveal">
-        <div class="tl-time">18:30</div>
-        <div class="tl-body">
-          <h3>Сбор гостей · Welcome-зона</h3>
-          <p>Погружаемся в атмосферу праздника: атмосферные фотозоны, живое общение и интерактив на удачу.</p>
-        </div>
-      </div>
-
-      <div class="tl-item reveal">
-        <div class="tl-time">19:00</div>
-        <div class="tl-body">
-          <h3>Начало программы</h3>
-          <p>Магия новогодних огней и тайны итальянского виноделия.</p>
-        </div>
-      </div>
-
-      <div class="tl-item tl-item--set reveal">
-        <div class="tl-time tl-time--word">Сет I</div>
-        <div class="tl-body">
-          <span class="set-tag">Гастрономический сет</span>
-          <h3>Сокровища сырного погреба</h3>
-        </div>
-      </div>
-
-      <div class="tl-item tl-item--set reveal">
-        <div class="tl-time tl-time--word">Сет II</div>
-        <div class="tl-body">
-          <span class="set-tag">Гастрономический сет</span>
-          <h3>Ароматы тосканской пекарни</h3>
-        </div>
-      </div>
-
-      <div class="tl-item reveal">
-        <div class="tl-time tl-time--word">В течение вечера</div>
-        <div class="tl-body">
-          <h3>Тайны вечера</h3>
-          <div class="interactives">
-            <div class="interactive">Зона исполнения желаний</div>
-            <div class="interactive">Тайны янтарной лозы</div>
-            <div class="interactive">Мастер живых портретов</div>
-            <div class="interactive">Ритмы южного солнца</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="tl-item tl-item--set reveal">
-        <div class="tl-time tl-time--word">Сет III</div>
-        <div class="tl-body">
-          <span class="set-tag">Гастрономический сет</span>
-          <h3>Колорит итальянских улочек</h3>
-        </div>
-      </div>
-
-      <div class="tl-item tl-item--set reveal">
-        <div class="tl-time tl-time--word">Сет IV</div>
-        <div class="tl-body">
-          <span class="set-tag">Гастрономический сет</span>
-          <h3>Жаркий огонь Тосканы</h3>
-        </div>
-      </div>
-
-      <div class="tl-item tl-item--set reveal">
-        <div class="tl-time tl-time--word">Сет V</div>
-        <div class="tl-body">
-          <span class="set-tag">Гастрономический сет</span>
-          <h3>Сладкий финал La Dolce Vita</h3>
-        </div>
-      </div>
-
-      <div class="tl-item tl-item--set reveal">
-        <div class="tl-time tl-time--word">Кульминация</div>
-        <div class="tl-body">
-          <h3>Магия новогодней полуночи</h3>
-        </div>
-      </div>
-
-      <div class="tl-item reveal">
-        <div class="tl-time">23:00</div>
-        <div class="tl-body">
-          <h3>Завершение основной программы</h3>
-        </div>
-      </div>
-
-      <div class="tl-item reveal">
-        <div class="tl-time tl-time--word">До 24:00</div>
-        <div class="tl-body">
-          <h3>Живое общение</h3>
-        </div>
-      </div>
+      <h3>Элегантный вечерний новогодний стиль</h3>
+      <p>В этом году красный — не обязательное условие для всего наряда, а яркий акцент вашего образа. Просто добавьте красную деталь: ленту на руку, платок или бутоньерку.</p>
     </div>
   </div>
 </section>
@@ -909,7 +805,7 @@ h1,h2,h3{font-family:var(--font-head);font-weight:600;line-height:1.15;margin:0}
      ================================================================= -->
 <section class="section section--emerald" id="tickets">
   <div class="wrap">
-    <span class="section__eyebrow reveal">IV &nbsp;·&nbsp; Билеты и рассадка</span>
+    <span class="section__eyebrow reveal">III &nbsp;·&nbsp; Билеты и рассадка</span>
     <h2 class="section__title reveal">Стоимость и Расположение</h2>
     <div class="ornament reveal"><span class="dia"></span></div>
 
@@ -917,13 +813,13 @@ h1,h2,h3{font-family:var(--font-head);font-weight:600;line-height:1.15;margin:0}
       <article class="tariff reveal">
         <div class="tariff__name">Чуть подальше</div>
         <div class="tariff__price">5 800 <small>₽</small></div>
-        <p class="tariff__desc">Всего 30 мест.</p>
+        <p class="tariff__desc">Всего 60 мест.</p>
       </article>
 
       <article class="tariff tariff--premium reveal">
         <div class="tariff__name">Очень близко</div>
         <div class="tariff__price">8 800 <small>₽</small></div>
-        <p class="tariff__desc">Всего 120 мест.</p>
+        <p class="tariff__desc">Всего 90 мест.</p>
       </article>
     </div>
 
@@ -943,7 +839,7 @@ h1,h2,h3{font-family:var(--font-head);font-weight:600;line-height:1.15;margin:0}
   <text x="768" y="102" text-anchor="middle" font-size="76" letter-spacing="6" fill="url(#gTitle)" style="fill:#f3d089">СХЕМА РАССАДКИ</text>
   <line x1="160" y1="140" x2="480" y2="140" stroke="#d9a441" stroke-opacity=".7"/><line x1="1056" y1="140" x2="1376" y2="140" stroke="#d9a441" stroke-opacity=".7"/>
   <text x="768" y="156" text-anchor="middle" font-size="32" letter-spacing="14" fill="#c4b393" font-family="Montserrat,sans-serif" font-weight="500">ITALIAN PARTY</text>
-  <rect x="103" y="192" width="266" height="245" rx="18" fill="rgba(255,240,200,.04)" stroke="rgba(217,164,65,.35)" stroke-dasharray="4 6"/><rect x="1256" y="274" width="243" height="232" rx="18" fill="rgba(255,240,200,.04)" stroke="rgba(217,164,65,.35)" stroke-dasharray="4 6"/><rect x="880" y="552" width="430" height="326" rx="64" fill="rgba(31,106,84,.14)" stroke="rgba(31,106,84,.55)" stroke-dasharray="4 6"/><line x1="345" y1="560" x2="345" y2="800" stroke="rgba(217,164,65,.35)" stroke-width="1.5"/><line x1="618" y1="555" x2="618" y2="800" stroke="rgba(217,164,65,.35)" stroke-width="1.5"/><line x1="877" y1="555" x2="877" y2="800" stroke="rgba(217,164,65,.35)" stroke-width="1.5"/><line x1="1313" y1="555" x2="1313" y2="800" stroke="rgba(217,164,65,.35)" stroke-width="1.5"/><rect x="139.0" y="208.0" width="72" height="60" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="175" y="249.9" text-anchor="middle" font-size="34" fill="#f6ecd2">3</text><rect x="139.0" y="281.0" width="72" height="60" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="175" y="322.9" text-anchor="middle" font-size="34" fill="#f6ecd2">2</text><rect x="139.0" y="353.0" width="72" height="60" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="175" y="394.9" text-anchor="middle" font-size="34" fill="#f6ecd2">1</text><rect x="269.0" y="281.0" width="72" height="60" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="305" y="322.9" text-anchor="middle" font-size="34" fill="#f6ecd2">7</text><rect x="269.0" y="353.0" width="72" height="60" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="305" y="394.9" text-anchor="middle" font-size="34" fill="#f6ecd2">8</text><rect x="264.0" y="434.0" width="72" height="60" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="300" y="475.9" text-anchor="middle" font-size="34" fill="#f6ecd2">20</text><rect x="391.0" y="434.0" width="72" height="60" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="427" y="475.9" text-anchor="middle" font-size="34" fill="#f6ecd2">21</text><rect x="1284.0" y="302.0" width="72" height="60" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1320" y="343.9" text-anchor="middle" font-size="34" fill="#f6ecd2">40</text><rect x="1405.0" y="302.0" width="72" height="60" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1441" y="343.9" text-anchor="middle" font-size="34" fill="#f6ecd2">41</text><rect x="1284.0" y="411.0" width="72" height="60" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1320" y="452.9" text-anchor="middle" font-size="34" fill="#f6ecd2">43</text><rect x="1405.0" y="411.0" width="72" height="60" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1441" y="452.9" text-anchor="middle" font-size="34" fill="#f6ecd2">42</text><rect x="371.5" y="648.0" width="225" height="108" rx="14" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="484" y="720.9" text-anchor="middle" font-size="54" fill="#f6ecd2">Б1</text><rect x="639.5" y="648.0" width="213" height="108" rx="14" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="746" y="720.9" text-anchor="middle" font-size="54" fill="#f6ecd2">Б2</text><ellipse cx="612" cy="378" rx="55" ry="97" fill="url(#gGold)" stroke="rgba(255,240,200,.45)" stroke-width="1.2" filter="url(#sh)"/><text x="612" y="392" text-anchor="middle" font-size="40" fill="#1a0f0a">22</text><rect x="704.0" y="301.0" width="66" height="60" rx="10" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="737" y="342.9" text-anchor="middle" font-size="34" fill="#1a0f0a">24</text><rect x="704.0" y="384.0" width="66" height="60" rx="10" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="737" y="425.9" text-anchor="middle" font-size="34" fill="#1a0f0a">23</text><rect x="867.0" y="290.0" width="66" height="60" rx="10" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="900" y="331.9" text-anchor="middle" font-size="34" fill="#1a0f0a">25</text><rect x="988.0" y="288.0" width="66" height="60" rx="10" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1021" y="329.9" text-anchor="middle" font-size="34" fill="#1a0f0a">26</text><rect x="1107.0" y="288.0" width="66" height="60" rx="10" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1140" y="329.9" text-anchor="middle" font-size="34" fill="#1a0f0a">35</text><rect x="826.0" y="374.0" width="56" height="60" rx="10" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="854" y="415.9" text-anchor="middle" font-size="34" fill="#1a0f0a">30</text><rect x="887.0" y="374.0" width="56" height="60" rx="10" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="915" y="415.9" text-anchor="middle" font-size="34" fill="#1a0f0a">31</text><rect x="948.0" y="374.0" width="56" height="60" rx="10" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="976" y="415.9" text-anchor="middle" font-size="34" fill="#1a0f0a">32</text><rect x="1009.0" y="374.0" width="56" height="60" rx="10" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1037" y="415.9" text-anchor="middle" font-size="34" fill="#1a0f0a">33</text><rect x="1069.0" y="374.0" width="56" height="60" rx="10" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1097" y="415.9" text-anchor="middle" font-size="34" fill="#1a0f0a">34</text><rect x="1153.0" y="393.0" width="66" height="60" rx="10" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1186" y="434.9" text-anchor="middle" font-size="34" fill="#1a0f0a">36</text><rect x="874.0" y="458.0" width="66" height="60" rx="10" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="907" y="499.9" text-anchor="middle" font-size="34" fill="#1a0f0a">39</text><rect x="961.0" y="458.0" width="66" height="60" rx="10" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="994" y="499.9" text-anchor="middle" font-size="34" fill="#1a0f0a">38</text><rect x="1044.0" y="458.0" width="66" height="60" rx="10" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1077" y="499.9" text-anchor="middle" font-size="34" fill="#1a0f0a">37</text><rect x="986.0" y="567.0" width="66" height="60" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1019" y="608.9" text-anchor="middle" font-size="34" fill="#f6ecd2">50</text><rect x="1093.0" y="567.0" width="66" height="60" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1126" y="608.9" text-anchor="middle" font-size="34" fill="#f6ecd2">51</text><rect x="1216.0" y="605.0" width="62" height="56" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1247" y="644.9" text-anchor="middle" font-size="34" fill="#f6ecd2">52</text><rect x="1216.0" y="667.0" width="62" height="56" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1247" y="706.9" text-anchor="middle" font-size="34" fill="#f6ecd2">53</text><rect x="1216.0" y="729.0" width="62" height="56" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1247" y="768.9" text-anchor="middle" font-size="34" fill="#f6ecd2">54</text><rect x="1216.0" y="792.0" width="62" height="56" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1247" y="831.9" text-anchor="middle" font-size="34" fill="#f6ecd2">55</text><circle cx="1012" cy="231" r="43" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1012" y="242.9" text-anchor="middle" font-size="34" fill="#1a0f0a">27</text><circle cx="1004" cy="820" r="42" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1004" y="831.9" text-anchor="middle" font-size="34" fill="#f6ecd2">57</text><circle cx="1120" cy="820" r="42" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1120" y="831.9" text-anchor="middle" font-size="34" fill="#f6ecd2">56</text><rect x="1368" y="616" width="118" height="196" rx="14" fill="url(#gRed)" stroke="rgba(255,200,200,.4)" stroke-width="1.2" filter="url(#sh)"/><circle cx="1427" cy="716" r="40" fill="#7e0d16" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1427" y="727.9" text-anchor="middle" font-size="34" fill="#ffd9d9">58</text><rect x="610" y="210" width="147" height="46" rx="10" fill="rgba(241,228,200,.10)" stroke="rgba(217,164,65,.55)"/><text x="683.5" y="241" text-anchor="middle" font-size="24" letter-spacing="3" fill="#f3d089">БАР</text><rect x="1285" y="208" width="178" height="46" rx="10" fill="rgba(241,228,200,.10)" stroke="rgba(217,164,65,.55)"/><text x="1374.0" y="239" text-anchor="middle" font-size="24" letter-spacing="3" fill="#f3d089">КУХНЯ</text><polygon points="70,858 70,655 192,548 316,655 316,858" fill="rgba(241,228,200,.10)" stroke="rgba(217,164,65,.6)" stroke-width="1.5"/><text x="193" y="732" text-anchor="middle" font-size="36" letter-spacing="2" fill="#f3d089">ВХОД</text><line x1="145" y1="756" x2="241" y2="756" stroke="#d9a441" stroke-width="1.5"/><circle cx="414" cy="932" r="19" fill="url(#gGreen)" stroke="rgba(255,240,200,.4)"/><text x="454" y="930" font-size="30" fill="#f3d089">5 800 ₽</text><text x="454" y="964" font-size="21" fill="#c4b393" font-family="Montserrat,sans-serif">зелёные столики</text><circle cx="684" cy="932" r="19" fill="url(#gGold)" stroke="rgba(255,240,200,.4)"/><text x="724" y="930" font-size="30" fill="#f3d089">8 800 ₽</text><text x="724" y="964" font-size="21" fill="#c4b393" font-family="Montserrat,sans-serif">жёлтые столики</text><circle cx="944" cy="932" r="19" fill="url(#gRed)" stroke="rgba(255,240,200,.4)"/><text x="984" y="930" font-size="30" fill="#f3d089">не бронируются</text><text x="984" y="964" font-size="21" fill="#c4b393" font-family="Montserrat,sans-serif">красные столики</text>
+  <rect x="103" y="192" width="266" height="245" rx="18" fill="rgba(255,240,200,.04)" stroke="rgba(217,164,65,.35)" stroke-dasharray="4 6"/><rect x="1256" y="274" width="243" height="232" rx="18" fill="rgba(255,240,200,.04)" stroke="rgba(217,164,65,.35)" stroke-dasharray="4 6"/><rect x="880" y="552" width="430" height="326" rx="64" fill="rgba(31,106,84,.14)" stroke="rgba(31,106,84,.55)" stroke-dasharray="4 6"/><line x1="345" y1="560" x2="345" y2="800" stroke="rgba(217,164,65,.35)" stroke-width="1.5"/><line x1="618" y1="555" x2="618" y2="800" stroke="rgba(217,164,65,.35)" stroke-width="1.5"/><line x1="877" y1="555" x2="877" y2="800" stroke="rgba(217,164,65,.35)" stroke-width="1.5"/><line x1="1313" y1="555" x2="1313" y2="800" stroke="rgba(217,164,65,.35)" stroke-width="1.5"/><rect x="139.0" y="208.0" width="72" height="60" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="175" y="249.9" text-anchor="middle" font-size="34" fill="#f6ecd2">3</text><rect x="139.0" y="281.0" width="72" height="60" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="175" y="322.9" text-anchor="middle" font-size="34" fill="#f6ecd2">2</text><rect x="139.0" y="353.0" width="72" height="60" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="175" y="394.9" text-anchor="middle" font-size="34" fill="#f6ecd2">1</text><rect x="269.0" y="281.0" width="72" height="60" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="305" y="322.9" text-anchor="middle" font-size="34" fill="#f6ecd2">7</text><rect x="269.0" y="353.0" width="72" height="60" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="305" y="394.9" text-anchor="middle" font-size="34" fill="#f6ecd2">8</text><rect x="264.0" y="434.0" width="72" height="60" rx="10" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="300" y="475.9" text-anchor="middle" font-size="34" fill="#1a0f0a">20</text><rect x="391.0" y="434.0" width="72" height="60" rx="10" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="427" y="475.9" text-anchor="middle" font-size="34" fill="#1a0f0a">21</text><rect x="1284.0" y="302.0" width="72" height="60" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1320" y="343.9" text-anchor="middle" font-size="34" fill="#f6ecd2">40</text><rect x="1405.0" y="302.0" width="72" height="60" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1441" y="343.9" text-anchor="middle" font-size="34" fill="#f6ecd2">41</text><rect x="1284.0" y="411.0" width="72" height="60" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1320" y="452.9" text-anchor="middle" font-size="34" fill="#f6ecd2">43</text><rect x="1405.0" y="411.0" width="72" height="60" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1441" y="452.9" text-anchor="middle" font-size="34" fill="#f6ecd2">42</text><rect x="371.5" y="648.0" width="225" height="108" rx="14" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="484" y="720.9" text-anchor="middle" font-size="54" fill="#f6ecd2">Б1</text><rect x="639.5" y="648.0" width="213" height="108" rx="14" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="746" y="720.9" text-anchor="middle" font-size="54" fill="#f6ecd2">Б2</text><ellipse cx="612" cy="378" rx="55" ry="97" fill="url(#gGold)" stroke="rgba(255,240,200,.45)" stroke-width="1.2" filter="url(#sh)"/><text x="612" y="392" text-anchor="middle" font-size="40" fill="#1a0f0a">22</text><rect x="704.0" y="301.0" width="66" height="60" rx="10" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="737" y="342.9" text-anchor="middle" font-size="34" fill="#1a0f0a">24</text><rect x="704.0" y="384.0" width="66" height="60" rx="10" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="737" y="425.9" text-anchor="middle" font-size="34" fill="#1a0f0a">23</text><rect x="867.0" y="290.0" width="66" height="60" rx="10" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="900" y="331.9" text-anchor="middle" font-size="34" fill="#1a0f0a">25</text><rect x="988.0" y="288.0" width="66" height="60" rx="10" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1021" y="329.9" text-anchor="middle" font-size="34" fill="#1a0f0a">26</text><rect x="1107.0" y="288.0" width="66" height="60" rx="10" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1140" y="329.9" text-anchor="middle" font-size="34" fill="#1a0f0a">35</text><rect x="826.0" y="374.0" width="56" height="60" rx="10" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="854" y="415.9" text-anchor="middle" font-size="34" fill="#1a0f0a">30</text><rect x="887.0" y="374.0" width="56" height="60" rx="10" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="915" y="415.9" text-anchor="middle" font-size="34" fill="#1a0f0a">31</text><rect x="948.0" y="374.0" width="56" height="60" rx="10" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="976" y="415.9" text-anchor="middle" font-size="34" fill="#1a0f0a">32</text><rect x="1009.0" y="374.0" width="56" height="60" rx="10" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1037" y="415.9" text-anchor="middle" font-size="34" fill="#1a0f0a">33</text><rect x="1069.0" y="374.0" width="56" height="60" rx="10" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1097" y="415.9" text-anchor="middle" font-size="34" fill="#1a0f0a">34</text><rect x="1153.0" y="393.0" width="66" height="60" rx="10" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1186" y="434.9" text-anchor="middle" font-size="34" fill="#1a0f0a">36</text><rect x="874.0" y="458.0" width="66" height="60" rx="10" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="907" y="499.9" text-anchor="middle" font-size="34" fill="#1a0f0a">39</text><rect x="961.0" y="458.0" width="66" height="60" rx="10" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="994" y="499.9" text-anchor="middle" font-size="34" fill="#1a0f0a">38</text><rect x="1044.0" y="458.0" width="66" height="60" rx="10" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1077" y="499.9" text-anchor="middle" font-size="34" fill="#1a0f0a">37</text><rect x="986.0" y="567.0" width="66" height="60" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1019" y="608.9" text-anchor="middle" font-size="34" fill="#f6ecd2">50</text><rect x="1093.0" y="567.0" width="66" height="60" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1126" y="608.9" text-anchor="middle" font-size="34" fill="#f6ecd2">51</text><rect x="1216.0" y="605.0" width="62" height="56" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1247" y="644.9" text-anchor="middle" font-size="34" fill="#f6ecd2">52</text><rect x="1216.0" y="667.0" width="62" height="56" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1247" y="706.9" text-anchor="middle" font-size="34" fill="#f6ecd2">53</text><rect x="1216.0" y="729.0" width="62" height="56" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1247" y="768.9" text-anchor="middle" font-size="34" fill="#f6ecd2">54</text><rect x="1216.0" y="792.0" width="62" height="56" rx="10" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1247" y="831.9" text-anchor="middle" font-size="34" fill="#f6ecd2">55</text><circle cx="1012" cy="231" r="43" fill="url(#gGold)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1012" y="242.9" text-anchor="middle" font-size="34" fill="#1a0f0a">27</text><circle cx="1004" cy="820" r="42" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1004" y="831.9" text-anchor="middle" font-size="34" fill="#f6ecd2">57</text><circle cx="1120" cy="820" r="42" fill="url(#gGreen)" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1120" y="831.9" text-anchor="middle" font-size="34" fill="#f6ecd2">56</text><rect x="1368" y="616" width="118" height="196" rx="14" fill="url(#gRed)" stroke="rgba(255,200,200,.4)" stroke-width="1.2" filter="url(#sh)"/><circle cx="1427" cy="716" r="40" fill="#7e0d16" stroke="rgba(255,240,200,.35)" stroke-width="1.2" filter="url(#sh)"/><text x="1427" y="727.9" text-anchor="middle" font-size="34" fill="#ffd9d9">58</text><rect x="610" y="210" width="147" height="46" rx="10" fill="rgba(241,228,200,.10)" stroke="rgba(217,164,65,.55)"/><text x="683.5" y="241" text-anchor="middle" font-size="24" letter-spacing="3" fill="#f3d089">БАР</text><rect x="1285" y="208" width="178" height="46" rx="10" fill="rgba(241,228,200,.10)" stroke="rgba(217,164,65,.55)"/><text x="1374.0" y="239" text-anchor="middle" font-size="24" letter-spacing="3" fill="#f3d089">КУХНЯ</text><polygon points="70,858 70,655 192,548 316,655 316,858" fill="rgba(241,228,200,.10)" stroke="rgba(217,164,65,.6)" stroke-width="1.5"/><text x="193" y="732" text-anchor="middle" font-size="36" letter-spacing="2" fill="#f3d089">ВХОД</text><line x1="145" y1="756" x2="241" y2="756" stroke="#d9a441" stroke-width="1.5"/><circle cx="414" cy="932" r="19" fill="url(#gGreen)" stroke="rgba(255,240,200,.4)"/><text x="454" y="930" font-size="30" fill="#f3d089">5 800 ₽</text><text x="454" y="964" font-size="21" fill="#c4b393" font-family="Montserrat,sans-serif">зелёные столики</text><circle cx="684" cy="932" r="19" fill="url(#gGold)" stroke="rgba(255,240,200,.4)"/><text x="724" y="930" font-size="30" fill="#f3d089">8 800 ₽</text><text x="724" y="964" font-size="21" fill="#c4b393" font-family="Montserrat,sans-serif">жёлтые столики</text><circle cx="944" cy="932" r="19" fill="url(#gRed)" stroke="rgba(255,240,200,.4)"/><text x="984" y="930" font-size="30" fill="#f3d089">не бронируются</text><text x="984" y="964" font-size="21" fill="#c4b393" font-family="Montserrat,sans-serif">красные столики</text>
 </svg>
         </div>
       </div>
@@ -960,7 +856,7 @@ h1,h2,h3{font-family:var(--font-head);font-weight:600;line-height:1.15;margin:0}
      ================================================================= -->
 <section class="section section--choco" id="booking">
   <div class="wrap">
-    <span class="section__eyebrow reveal">V &nbsp;·&nbsp; Регистрация и оплата</span>
+    <span class="section__eyebrow reveal">IV &nbsp;·&nbsp; Регистрация и оплата</span>
     <h2 class="section__title reveal">Забронируйте свое место</h2>
     <div class="ornament reveal"><span class="dia"></span></div>
 
